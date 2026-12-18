@@ -1,0 +1,6 @@
+{
+  "name": "Télézapp",
+  "description": "Votre compagnon gratuit de téléréalité française : programmes, rendez-vous, pronostics, actus RSS et mode anti-spoiler.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

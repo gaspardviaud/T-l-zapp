@@ -1,0 +1,34 @@
+{
+  "id": "/",
+  "name": "Télézapp",
+  "short_name": "Télézapp",
+  "description": "Votre compagnon gratuit de téléréalité française : programmes, calendrier, pronostics, actus RSS et mode anti-spoiler.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "lang": "fr",
+  "theme_color": "#0D0D0F",
+  "background_color": "#0D0D0F",
+  "categories": ["entertainment", "lifestyle", "news"],
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
